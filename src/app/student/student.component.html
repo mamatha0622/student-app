@@ -1,0 +1,34 @@
+<div class="student-card">
+  <h2>Student Details</h2>
+
+  <div class="detail">
+    <strong>Name:</strong>
+    <span>{{ student.name }}</span>
+  </div>
+  <div class="detail">
+    <strong>Age:</strong>
+    <span>{{ student.age }}</span>
+  </div>
+  <div class="detail">
+    <strong>Course:</strong>
+    <span>{{ student.course }}</span>
+  </div>
+  <div class="detail">
+    <strong>Marks:</strong>
+    <span>{{ student.marks }}</span>
+  </div>
+
+  <hr>
+
+  <div class="form-row">
+    <label for="name">Update Name:</label>
+    <input id="name" type="text" [(ngModel)]="student.name">
+  </div>
+
+  <button (click)="submit()">Submit</button>
+
+  <div class="status">
+    <span class="status-icon">✔</span>
+    <span>Student is eligible</span>
+  </div>
+</div>
